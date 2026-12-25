@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envguard"
+version = "1.0.0"
+description = "Zero-dependency .env linter, schema validator, diff checker, and secret leak scanner."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Dharash", email = "dharashvaish75@gmail.com"}
+]
+keywords = ["dotenv", "env", "config", "validator", "linter", "cli", "security", "devops"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Security",
+]
+
+[project.scripts]
+envguard = "envguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/dharashvaish75-cell/envguard"
+Repository = "https://github.com/dharashvaish75-cell/envguard"
+Issues = "https://github.com/dharashvaish75-cell/envguard/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
